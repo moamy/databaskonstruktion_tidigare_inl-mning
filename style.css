@@ -1,0 +1,217 @@
+/* 
+rich black: #040F0F
+forest green: #248232
+pigment green: #2BA84A
+gunmetal: #2D3A3A
+honeydew: #EBFFEB
+
+
+Notes: Byt ut all replacement text
+Lägg till mer data!!!!
+Förkorta CSS
+*/
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Mono+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Major+Mono+Display&family=Rubik+Mono+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@300&family=Major+Mono+Display&family=Rubik+Mono+One&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+}
+.operationBody{
+    background-color: #040F0F;
+    color: #EBFFEB;
+}
+header{
+    background-color: #248232;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 5rem;
+    flex-wrap: wrap;
+    min-height: fit-content;
+}
+header > *{
+    margin: 0 1rem .5rem 1rem;
+    font-size: 1.5rem;
+    color: #EBFFEB;
+    text-decoration: none;
+    font-family: 'Rubik Mono One', sans-serif;
+}
+header p{
+    display: block;
+}
+.centerContainer{
+    display: flex;
+    margin: auto;
+    width: 80vw;
+    height: fit-content;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+}
+.majorMono{
+    font-family: 'Major Mono Display', monospace;
+}
+.chivoMono{
+    font-family: 'Chivo Mono', monospace;
+}
+.rem12{
+    font-size: 1.2rem;
+}
+.alienH2{
+    animation: typing 1.5s steps(40, end);
+    overflow: hidden;
+    white-space: nowrap;
+    color: #EBFFEB;
+}
+p{
+    margin: 1rem 0;
+}
+.obsP{
+    width: 50%;
+}
+.alienForm{
+    padding: 1rem;
+    width: 50vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+form{
+    margin: 1rem 0 1rem 0;
+    background-color: #2D3A3A;
+    padding: 1rem;
+    border-radius: 5px;
+    border: #040F0F 3px solid;
+}
+.alienForm select{
+    width: 50%;
+    margin: 0 1rem;
+}
+.alienForm input{
+    margin: 0 1rem;
+}
+.alienForm select, input{
+    padding: 1rem;
+    background-color: #EBFFEB;
+    color: #040F0F;
+    border: #040F0F 3px solid;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    font-family: 'Chivo Mono', monospace;
+}
+input{
+    max-width: 50%;
+}
+table{
+    border: #040F0F 3px solid;
+    color: #040F0F;
+    font-size: 1.2rem;
+    font-family: 'Chivo Mono', monospace;
+    border-spacing: 5px;
+    max-width: 90vw;
+}
+table td{
+    padding: 1rem;
+    background-color: #EBFFEB;
+}
+table thead{
+    background-color: #2D3A3A;
+    color: #EBFFEB;
+}
+th{
+    padding: .5rem;
+}
+.textForm{
+    width: 40vw;
+    font-family: 'Chivo Mono', monospace;
+    color: #EBFFEB;
+    font-size: 1.2rem;
+}
+.textForm div{
+    display: flex;
+    justify-content: space-between;
+    margin: 1rem 0;
+}
+.operationForm div{
+    width:10%;
+}
+.operationForm input{
+    max-width: 100%;
+}
+.successHref{
+    color: #EBFFEB;
+    margin: 2rem 0;
+    font-size: 1.2rem;
+    animation: blink-caret 1s step-end infinite;
+    border-right: .15em solid #EBFFEB; 
+    padding: .5rem;
+}
+.reportSuccess{
+    color: #248232;
+    animation: blink-caret 1s step-end infinite;
+    border-right: .15em solid #EBFFEB; 
+}
+[type='checkbox']{
+    width: 1.3rem;
+    height: 1.3rem;
+}
+.inDiv{
+    background-color: #2D3A3A;
+    border-radius: 20px;
+    width: fit-content;
+    height: 1rem;
+    min-height: fit-content;
+    margin: 2rem 0;
+    padding: 2rem;
+}
+.inDiv a{
+    color: #EBFFEB;
+    padding: 2rem;
+    text-decoration: none;
+}
+.emoticon{
+    animation: bounce 2s infinite ease;
+    position: absolute;
+    margin-left: 1ch;
+}
+@keyframes typing {
+    from { width: 0 }
+    to { width: 60% }
+  }
+@keyframes blink-caret {
+    from, to { border-color: transparent }
+    50% { border-color: #EBFFEB; }
+}
+@keyframes blink-caret-green {
+    from, to { border-color: transparent }
+    50% { border-color: #248232; }
+}
+@keyframes bounce {
+    0%   { transform: translateY(0); }
+    50%  { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+@media (max-width: 800px) {
+    table{
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+    .alienH2{
+        animation: none;
+        white-space: wrap;
+    }
+    .textForm, .obsP{
+        width:80vw;
+    }
+    .emoticon{
+        display: initial;
+        position: relative;
+    }
+    .alienForm select{
+        width: 90%;
+    }
+}
